@@ -49,7 +49,7 @@ The React app is served by the NX development server.
     npm install
     ```
 
-4.  Serve the application (this assumes your NX app is named `client`):
+4.  Serve the application:
 
     ```bash
     npx nx serve client
