@@ -1,0 +1,314 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.0.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        },
+        "build": {
+          "targetName": "build",
+          "configName": "tsconfig.lib.json",
+          "buildDepsName": "build-deps",
+          "watchDepsName": "watch-deps"
+        }
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "testTargetName": "test",
+        "serveTargetName": "serve",
+        "devTargetName": "dev",
+        "previewTargetName": "preview",
+        "serveStaticTargetName": "serve-static",
+        "typecheckTargetName": "typecheck",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".nx/workspace-data/tsconfig-files.hash",
+        "hash": "8591910360730785635"
+      },
+      {
+        "file": ".nx/workspace-data/tsc-2568428459166798129.hash",
+        "hash": "5879717917078715927"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~a1370cf3",
+        "hash": "8839091386164278615"
+      },
+      {
+        "file": ".editorconfig",
+        "hash": "5443105041930014821"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~53c6ec79",
+        "hash": "4113836891456951384"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~8e3d5df5",
+        "hash": "12224904011318329732"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~48f25716",
+        "hash": "15103572587759479908"
+      },
+      {
+        "file": "package.json",
+        "hash": "3535175842311135468"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~d8cdb987",
+        "hash": "15403093803740707628"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "8944620160701465"
+      },
+      {
+        "file": ".nx/workspace-data/file-map.json",
+        "hash": "17137139534560943514"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~3c4f3705",
+        "hash": "34837798187944616"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~1aaea411",
+        "hash": "3844035413761012494"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~730fccb8",
+        "hash": "5188473274239541163"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~bf6d92bc",
+        "hash": "5340822991896926149"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "14662218034062734820"
+      },
+      {
+        "file": ".nx/workspace-data/eslint-2654242865465226088.hash",
+        "hash": "15112186499685350127"
+      },
+      {
+        "file": ".nx/workspace-data/abeedd82-a22d-4e1f-b595-e59413386c06.db",
+        "hash": "8219441912018952350"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~48a793c7",
+        "hash": "8359676330468622668"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~f63fc8cc",
+        "hash": "4998201417781076237"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "4637156562308165301"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~9654a1ff",
+        "hash": "13154734295957211569"
+      },
+      {
+        "file": "README.md",
+        "hash": "3376848009627598607"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~4003c4ce",
+        "hash": "17055182099669063475"
+      },
+      {
+        "file": ".nx/workspace-data/d/daemon.log",
+        "hash": "5579957529138170211"
+      },
+      {
+        "file": ".nx/workspace-data/jest-7930610538513362720.hash",
+        "hash": "11585715210265560775"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "11786976467627408855"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "1108094990335379355"
+      },
+      {
+        "file": "nx.json",
+        "hash": "13949730729838090749"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~88b40008",
+        "hash": "6175206821369092038"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "18153682218534786181"
+      },
+      {
+        "file": ".nx/workspace-data/vite-9347777721732807074.hash",
+        "hash": "16315676294099604344"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~f617086e",
+        "hash": "15503045092504819308"
+      },
+      {
+        "file": ".nx/workspace-data/source-maps.json",
+        "hash": "16413604903363490022"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json",
+        "hash": "12802311117669999802"
+      },
+      {
+        "file": ".nx/workspace-data/project-graph.json~98c406e0",
+        "hash": "879262241414245256"
+      }
+    ],
+    "projectFileMap": {
+      "@ant-demo-frontend/client": [
+        {
+          "file": "apps/client/eslint.config.mjs",
+          "hash": "8789163670399984295",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/client/index.html",
+          "hash": "17743788895777739047"
+        },
+        {
+          "file": "apps/client/jest.config.ts",
+          "hash": "10160290383252741609"
+        },
+        {
+          "file": "apps/client/package.json",
+          "hash": "15937663027155708534"
+        },
+        {
+          "file": "apps/client/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/client/src/app/app.module.scss",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "apps/client/src/app/app.spec.tsx",
+          "hash": "6408114030070877083",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/client/src/app/app.tsx",
+          "hash": "12900349900342208753",
+          "deps": [
+            "npm:antd"
+          ]
+        },
+        {
+          "file": "apps/client/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/client/src/components/server-table/server-table.module.scss",
+          "hash": "125145030238681982"
+        },
+        {
+          "file": "apps/client/src/components/server-table/server-table.spec.tsx",
+          "hash": "3038079915749799047",
+          "deps": [
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "apps/client/src/components/server-table/server-table.tsx",
+          "hash": "13547207904789786427",
+          "deps": [
+            "npm:react",
+            "npm:antd"
+          ]
+        },
+        {
+          "file": "apps/client/src/main.tsx",
+          "hash": "6494962159756833686",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/client/src/styles.scss",
+          "hash": "5195668842064076916"
+        },
+        {
+          "file": "apps/client/tsconfig.app.json",
+          "hash": "15731501688779651825"
+        },
+        {
+          "file": "apps/client/tsconfig.json",
+          "hash": "9240132813632071828"
+        },
+        {
+          "file": "apps/client/tsconfig.spec.json",
+          "hash": "12275602610692469805"
+        },
+        {
+          "file": "apps/client/vite.config.mjs",
+          "hash": "12504782165026121802",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "4672075664412629542"
+}

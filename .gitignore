@@ -1,0 +1,70 @@
+# =========================
+# Visual Studio / .NET Core
+# =========================
+**/[Bb]in/
+**/[Oo]bj/
+.vs/
+
+# =========================
+# Node.js / NX / IDEs
+# =========================
+**/node_modules/
+dist/
+tmp/
+out-tsc/
+build/
+coverage/
+.npm/
+*.log
+npm-debug.log
+yarn-error.log
+testem.log
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/libpeerconnection.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# NX
+.nx/cache
+.nx/workspace-data
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+# Vite
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+test-output
+
+# =========================
+# Docker
+# =========================
+.dockerignore
+
+# =========================
+# Local Environment
+# =========================
+.env
+.env.local
+*.env.local

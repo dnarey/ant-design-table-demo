@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: server/AntDemo.Api/Dockerfile
+    container_name: antdemo_api
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      - POSTGRES_HOST=db
+      - POSTGRES_PASSWORD=secretpassword
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    depends_on:
+      - db
+
+  # PostgreSQL Database Service
+  db:
+    image: postgres:16.1
+    container_name: antdemo_db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=AntDemo
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=secretpassword
+    ports:
+      - "5432:5432"
+    volumes:
+      # Mount init script to be run on startup
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+

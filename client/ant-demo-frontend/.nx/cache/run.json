@@ -1,0 +1,9 @@
+{
+  "run": {
+    "command": "nx run @ant-demo-frontend/client:serve",
+    "startTime": "2025-10-22T20:02:41.597Z",
+    "endTime": "2025-10-22T20:02:43.332Z",
+    "inner": false
+  },
+  "tasks": []
+}
